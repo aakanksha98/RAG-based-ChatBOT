@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Company Knowledge Chatbot</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="top-bar">
+        <div>
+          <h1>Company Knowledge Chatbot</h1>
+          <p id="statusText">Checking backend...</p>
+        </div>
+        <div class="upload-area">
+          <input id="fileInput" type="file" accept=".pdf,.txt,.csv" hidden />
+          <button id="uploadButton" type="button">Upload Document</button>
+        </div>
+      </section>
+
+      <section id="notice" class="notice" hidden></section>
+
+      <section id="chatMessages" class="chat-messages" aria-live="polite">
+        <article class="message assistant">
+          <div class="bubble">
+            Upload a company document, then ask a question about it.
+          </div>
+        </article>
+      </section>
+
+      <form id="chatForm" class="chat-form">
+        <input
+          id="questionInput"
+          type="text"
+          placeholder="Ask about the uploaded document..."
+          autocomplete="off"
+        />
+        <button id="sendButton" type="submit">Send</button>
+      </form>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
